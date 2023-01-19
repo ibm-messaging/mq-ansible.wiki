@@ -1,8 +1,7 @@
 As testing framework, we have implemented:
 
-* Molecule tests for roles
 * Unit test for modules
-* Playbooks to test the module's functionality.
+* Playbooks to test the roles and module's functionality.
 
 
 ## Unit test for modules - test_queue_manager.py

@@ -36,7 +36,7 @@ def test_delete_qm(self):
 
 These playbooks test the functionality and performance of the roles and the queue_manager module in ansible plays.
 
-#### To run the test playbooks first:
+To run the test playbooks first:
 
 1. make sure you are in the right directory 
     ```shell
@@ -46,7 +46,7 @@ These playbooks test the functionality and performance of the roles and the queu
     ```shell
     $ export ANSIBLE_LIBRARY=<PATH-TO>/ansible_mq/ansible_collections/ibm/ibmmq/library
     ```
-   - ##### *NOTE* : change `<PATH-TO>` to your local directory path:
+   - *NOTE* : change `<PATH-TO>` to your local directory path:
 3. run all test playbooks with `main.py`
 
 #### To add playbook tests:

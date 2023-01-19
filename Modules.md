@@ -59,7 +59,7 @@ Module to create, start, delete a queue manager and run MQSC file.
 
 ### Example of unit testing of module 
 
-Note: Exeption classes `AnsibleExitJson` and `AnsibleFailJson` should be set. See [`test_queue_manager.py`](ansible_collections/ibm/ibmmq/tests/unit/test_queue_manager.py) for reference.
+Note: Exeption classes `AnsibleExitJson` and `AnsibleFailJson` should be set. See [`test_queue_manager.py`](https://github.com/ibm-messaging/mq-ansible/blob/main/ansible_collections/ibm/ibmmq/tests/unit/test_queue_manager.py) for reference.
 
 ```
 def test_delete_qm(self):
